@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17191d"><title>BTC RPS Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark">R</span><span>RPS <b>ARENA</b></span></a><div class="top-right"><span class="mode-pill"><i></i> MODO PRUEBA</span><button id="signout" class="quiet hidden">Cerrar sesión</button></div></header>
+  <main class="layout">
+    <section class="hero"><p class="eyebrow">JUEGO MULTIJUGADOR</p><h1>Tu siguiente movimiento<br><span>lo decide la estrategia.</span></h1><p class="subhead">Piedra, papel o tijera. Partidas en tiempo real con créditos de prueba.</p></section>
+    <section id="auth-panel" class="panel auth-panel"><div><p class="eyebrow">ACCESO</p><h2>Entra a la arena</h2><p class="muted">Inicia sesión o crea una cuenta para guardar tu progreso.</p></div><label>Correo electrónico<input id="email" type="email" autocomplete="email" placeholder="tu@correo.com"></label><label>Contraseña<input id="password" type="password" autocomplete="current-password" placeholder="Mínimo 6 caracteres"></label><div class="button-row"><button id="login" class="btn primary">Iniciar sesión</button><button id="register" class="btn secondary">Crear cuenta</button></div><p id="auth-message" class="notice" aria-live="polite"></p></section>
+    <section id="game-panel" class="game-grid hidden">
+      <div class="panel balance-panel"><div><p class="eyebrow">SALDO DE PRUEBA</p><p id="balance" class="balance">— <small>CR</small></p><p class="muted small">Los créditos no tienen valor monetario.</p></div><div class="stake-box"><span>Entrada por partida</span><strong id="stake">10 CR</strong></div></div>
+      <div class="panel match-panel"><div class="panel-heading"><div><p class="eyebrow">SALA DE JUEGO</p><h2 id="game-title">Encuentra un rival</h2></div><span id="status" class="status">LISTO</span></div><p id="game-message" class="muted">Busca un oponente para comenzar una partida.</p><div class="moves" id="moves"><button class="move" data-move="rock" disabled><span class="move-symbol">●</span><strong>Piedra</strong><small>Fuerza</small></button><button class="move" data-move="paper" disabled><span class="move-symbol paper-symbol">▤</span><strong>Papel</strong><small>Control</small></button><button class="move" data-move="scissors" disabled><span class="move-symbol scissors-symbol">✂</span><strong>Tijera</strong><small>Precisión</small></button></div><div class="button-row game-actions"><button id="queue" class="btn primary">Buscar rival</button><button id="cancel-queue" class="btn secondary hidden">Cancelar búsqueda</button></div><p id="move-message" class="notice" aria-live="polite"></p></div>
+      <div class="panel history-panel"><div class="panel-heading"><div><p class="eyebrow">ACTIVIDAD</p><h2>Última partida</h2></div></div><div id="history" class="history-empty">Tus resultados aparecerán aquí al terminar una partida.</div><p class="fine-print">Las partidas y los saldos se gestionan en el servidor. Este prototipo utiliza únicamente créditos de prueba.</p></div>
+    </section>
+    <footer><span>BTC RPS ARENA</span><span>Prototipo · Sin apuestas ni pagos reales</span></footer>
+  </main>
+  <script src="/socket.io/socket.io.js"></script><script src="/config.js"></script><script src="/i18n.js"></script><script type="module" src="/app.js"></script>
+</body></html>

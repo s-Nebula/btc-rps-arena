@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Este starter usa PostgreSQL como fuente de verdad para saldos y partidas.
+    // Bloquea acceso cliente hasta que se definan documentos y permisos concretos.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
