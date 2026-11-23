@@ -52,3 +52,9 @@ La configuración de CORS de Socket.IO es permisiva para facilitar el prototipo;
 ## Antes de habilitar dinero real
 
 Mantén los pagos desactivados. Operar juegos con apuestas o premios monetarios puede activar requisitos de licencia, juego responsable, protección al consumidor, impuestos, AML/KYC y restricciones territoriales. La disponibilidad global no debe asumirse: requiere asesoría jurídica y controles de acceso por país. La seudonimización no garantiza anonimato absoluto, especialmente con pagos y registros técnicos.
+
+## Licencia
+
+Copyright © 2026 Nebula (s-Nebula).
+
+Este programa es software libre bajo la GNU Affero General Public License versión 3 (AGPL-3.0). Ver `LICENSE`.
